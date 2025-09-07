@@ -1,0 +1,81 @@
+/* Reset osnovnih margina i paddinga */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Osnovni stil tela stranice */
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    color: #333;
+  }
+  
+  /* Naslov i opis na vrhu */
+  header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  header p {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  /* GALERIJA */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 kolone na desktopu */
+    gap: 20px;
+  }
+  
+  /* Kartica za svaku sliku */
+  .card {
+    background: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  /* Thumbnail slika */
+  .thumb {
+    background-color: #007bff; /* Plava pozadina */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 150px;
+  }
+  
+  /* Tekst ispod slike */
+  .caption {
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  
+  /* TABLETI – kada je širina ekrana manja od 992px */
+  @media (max-width: 992px) {
+    .gallery {
+      grid-template-columns: repeat(2, 1fr); /* 2 kolone */
+    }
+  }
+  
+  /* TELEFONI – kada je širina ekrana manja od 600px */
+  @media (max-width: 600px) {
+    .gallery {
+      grid-template-columns: 1fr; /* 1 kolona */
+    }
+  }
+  .card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+  }
+  
